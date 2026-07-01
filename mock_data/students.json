@@ -1,0 +1,52 @@
+[
+  {
+    "id": "STU101",
+    "name": "Anupam Hegde",
+    "grade": "10"
+  },
+  {
+    "id": "STU102",
+    "name": "Priya Sharma",
+    "grade": "10"
+  },
+  {
+    "id": "STU103",
+    "name": "Rohan Mehta",
+    "grade": "9"
+  },
+  {
+    "id": "STU104",
+    "name": "Sneha Iyer",
+    "grade": "10"
+  },
+  {
+    "id": "STU105",
+    "name": "Arjun Nair",
+    "grade": "9"
+  },
+  {
+    "id": "STU106",
+    "name": "Kavya Reddy",
+    "grade": "10"
+  },
+  {
+    "id": "STU107",
+    "name": "Vikram Patil",
+    "grade": "11"
+  },
+  {
+    "id": "STU108",
+    "name": "Divya Menon",
+    "grade": "11"
+  },
+  {
+    "id": "STU109",
+    "name": "Rahul Desai",
+    "grade": "9"
+  },
+  {
+    "id": "STU110",
+    "name": "Neha Kulkarni",
+    "grade": "10"
+  }
+]

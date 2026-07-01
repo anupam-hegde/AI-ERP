@@ -1,0 +1,1282 @@
+[
+  {
+    "id": 7,
+    "student_id": "STU101",
+    "subject": "Biology",
+    "marks_obtained": 49,
+    "max_marks": 59,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 8,
+    "student_id": "STU101",
+    "subject": "Biology",
+    "marks_obtained": 45,
+    "max_marks": 52,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 5,
+    "student_id": "STU101",
+    "subject": "Chemistry",
+    "marks_obtained": 87,
+    "max_marks": 93,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 6,
+    "student_id": "STU101",
+    "subject": "Chemistry",
+    "marks_obtained": 57,
+    "max_marks": 64,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 15,
+    "student_id": "STU101",
+    "subject": "Computer Science",
+    "marks_obtained": 57,
+    "max_marks": 65,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 16,
+    "student_id": "STU101",
+    "subject": "Computer Science",
+    "marks_obtained": 81,
+    "max_marks": 91,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 9,
+    "student_id": "STU101",
+    "subject": "English",
+    "marks_obtained": 79,
+    "max_marks": 80,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 10,
+    "student_id": "STU101",
+    "subject": "English",
+    "marks_obtained": 90,
+    "max_marks": 99,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 13,
+    "student_id": "STU101",
+    "subject": "Geography",
+    "marks_obtained": 58,
+    "max_marks": 62,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 14,
+    "student_id": "STU101",
+    "subject": "Geography",
+    "marks_obtained": 77,
+    "max_marks": 81,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 11,
+    "student_id": "STU101",
+    "subject": "History",
+    "marks_obtained": 75,
+    "max_marks": 79,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 12,
+    "student_id": "STU101",
+    "subject": "History",
+    "marks_obtained": 89,
+    "max_marks": 90,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 1,
+    "student_id": "STU101",
+    "subject": "Mathematics",
+    "marks_obtained": 66,
+    "max_marks": 68,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 2,
+    "student_id": "STU101",
+    "subject": "Mathematics",
+    "marks_obtained": 92,
+    "max_marks": 92,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 3,
+    "student_id": "STU101",
+    "subject": "Physics",
+    "marks_obtained": 84,
+    "max_marks": 89,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 4,
+    "student_id": "STU101",
+    "subject": "Physics",
+    "marks_obtained": 48,
+    "max_marks": 55,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 23,
+    "student_id": "STU102",
+    "subject": "Biology",
+    "marks_obtained": 47,
+    "max_marks": 79,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 24,
+    "student_id": "STU102",
+    "subject": "Biology",
+    "marks_obtained": 72,
+    "max_marks": 79,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 21,
+    "student_id": "STU102",
+    "subject": "Chemistry",
+    "marks_obtained": 43,
+    "max_marks": 53,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 22,
+    "student_id": "STU102",
+    "subject": "Chemistry",
+    "marks_obtained": 39,
+    "max_marks": 65,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 31,
+    "student_id": "STU102",
+    "subject": "Computer Science",
+    "marks_obtained": 55,
+    "max_marks": 78,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 32,
+    "student_id": "STU102",
+    "subject": "Computer Science",
+    "marks_obtained": 64,
+    "max_marks": 98,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 25,
+    "student_id": "STU102",
+    "subject": "English",
+    "marks_obtained": 80,
+    "max_marks": 85,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 26,
+    "student_id": "STU102",
+    "subject": "English",
+    "marks_obtained": 63,
+    "max_marks": 70,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 29,
+    "student_id": "STU102",
+    "subject": "Geography",
+    "marks_obtained": 49,
+    "max_marks": 78,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 30,
+    "student_id": "STU102",
+    "subject": "Geography",
+    "marks_obtained": 78,
+    "max_marks": 97,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 27,
+    "student_id": "STU102",
+    "subject": "History",
+    "marks_obtained": 76,
+    "max_marks": 89,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 28,
+    "student_id": "STU102",
+    "subject": "History",
+    "marks_obtained": 73,
+    "max_marks": 77,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 17,
+    "student_id": "STU102",
+    "subject": "Mathematics",
+    "marks_obtained": 98,
+    "max_marks": 98,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 18,
+    "student_id": "STU102",
+    "subject": "Mathematics",
+    "marks_obtained": 52,
+    "max_marks": 56,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 19,
+    "student_id": "STU102",
+    "subject": "Physics",
+    "marks_obtained": 52,
+    "max_marks": 77,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 20,
+    "student_id": "STU102",
+    "subject": "Physics",
+    "marks_obtained": 59,
+    "max_marks": 61,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 39,
+    "student_id": "STU103",
+    "subject": "Biology",
+    "marks_obtained": 49,
+    "max_marks": 68,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 40,
+    "student_id": "STU103",
+    "subject": "Biology",
+    "marks_obtained": 54,
+    "max_marks": 67,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 37,
+    "student_id": "STU103",
+    "subject": "Chemistry",
+    "marks_obtained": 61,
+    "max_marks": 67,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 38,
+    "student_id": "STU103",
+    "subject": "Chemistry",
+    "marks_obtained": 49,
+    "max_marks": 54,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 47,
+    "student_id": "STU103",
+    "subject": "Computer Science",
+    "marks_obtained": 59,
+    "max_marks": 76,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 48,
+    "student_id": "STU103",
+    "subject": "Computer Science",
+    "marks_obtained": 71,
+    "max_marks": 84,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 41,
+    "student_id": "STU103",
+    "subject": "English",
+    "marks_obtained": 69,
+    "max_marks": 70,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 42,
+    "student_id": "STU103",
+    "subject": "English",
+    "marks_obtained": 31,
+    "max_marks": 55,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 45,
+    "student_id": "STU103",
+    "subject": "Geography",
+    "marks_obtained": 60,
+    "max_marks": 95,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 46,
+    "student_id": "STU103",
+    "subject": "Geography",
+    "marks_obtained": 40,
+    "max_marks": 54,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 43,
+    "student_id": "STU103",
+    "subject": "History",
+    "marks_obtained": 36,
+    "max_marks": 59,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 44,
+    "student_id": "STU103",
+    "subject": "History",
+    "marks_obtained": 46,
+    "max_marks": 74,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 33,
+    "student_id": "STU103",
+    "subject": "Mathematics",
+    "marks_obtained": 62,
+    "max_marks": 90,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 34,
+    "student_id": "STU103",
+    "subject": "Mathematics",
+    "marks_obtained": 98,
+    "max_marks": 99,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 35,
+    "student_id": "STU103",
+    "subject": "Physics",
+    "marks_obtained": 72,
+    "max_marks": 83,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 36,
+    "student_id": "STU103",
+    "subject": "Physics",
+    "marks_obtained": 60,
+    "max_marks": 90,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 55,
+    "student_id": "STU104",
+    "subject": "Biology",
+    "marks_obtained": 36,
+    "max_marks": 50,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 56,
+    "student_id": "STU104",
+    "subject": "Biology",
+    "marks_obtained": 58,
+    "max_marks": 69,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 53,
+    "student_id": "STU104",
+    "subject": "Chemistry",
+    "marks_obtained": 85,
+    "max_marks": 98,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 54,
+    "student_id": "STU104",
+    "subject": "Chemistry",
+    "marks_obtained": 67,
+    "max_marks": 74,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 63,
+    "student_id": "STU104",
+    "subject": "Computer Science",
+    "marks_obtained": 37,
+    "max_marks": 51,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 64,
+    "student_id": "STU104",
+    "subject": "Computer Science",
+    "marks_obtained": 60,
+    "max_marks": 71,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 57,
+    "student_id": "STU104",
+    "subject": "English",
+    "marks_obtained": 72,
+    "max_marks": 76,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 58,
+    "student_id": "STU104",
+    "subject": "English",
+    "marks_obtained": 95,
+    "max_marks": 97,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 61,
+    "student_id": "STU104",
+    "subject": "Geography",
+    "marks_obtained": 49,
+    "max_marks": 64,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 62,
+    "student_id": "STU104",
+    "subject": "Geography",
+    "marks_obtained": 69,
+    "max_marks": 77,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 59,
+    "student_id": "STU104",
+    "subject": "History",
+    "marks_obtained": 80,
+    "max_marks": 84,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 60,
+    "student_id": "STU104",
+    "subject": "History",
+    "marks_obtained": 63,
+    "max_marks": 64,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 49,
+    "student_id": "STU104",
+    "subject": "Mathematics",
+    "marks_obtained": 41,
+    "max_marks": 76,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 50,
+    "student_id": "STU104",
+    "subject": "Mathematics",
+    "marks_obtained": 57,
+    "max_marks": 63,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 51,
+    "student_id": "STU104",
+    "subject": "Physics",
+    "marks_obtained": 74,
+    "max_marks": 74,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 52,
+    "student_id": "STU104",
+    "subject": "Physics",
+    "marks_obtained": 48,
+    "max_marks": 94,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 71,
+    "student_id": "STU105",
+    "subject": "Biology",
+    "marks_obtained": 47,
+    "max_marks": 55,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 72,
+    "student_id": "STU105",
+    "subject": "Biology",
+    "marks_obtained": 46,
+    "max_marks": 77,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 69,
+    "student_id": "STU105",
+    "subject": "Chemistry",
+    "marks_obtained": 79,
+    "max_marks": 87,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 70,
+    "student_id": "STU105",
+    "subject": "Chemistry",
+    "marks_obtained": 47,
+    "max_marks": 92,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 79,
+    "student_id": "STU105",
+    "subject": "Computer Science",
+    "marks_obtained": 59,
+    "max_marks": 67,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 80,
+    "student_id": "STU105",
+    "subject": "Computer Science",
+    "marks_obtained": 38,
+    "max_marks": 66,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 73,
+    "student_id": "STU105",
+    "subject": "English",
+    "marks_obtained": 50,
+    "max_marks": 79,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 74,
+    "student_id": "STU105",
+    "subject": "English",
+    "marks_obtained": 34,
+    "max_marks": 53,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 77,
+    "student_id": "STU105",
+    "subject": "Geography",
+    "marks_obtained": 56,
+    "max_marks": 70,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 78,
+    "student_id": "STU105",
+    "subject": "Geography",
+    "marks_obtained": 73,
+    "max_marks": 98,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 75,
+    "student_id": "STU105",
+    "subject": "History",
+    "marks_obtained": 57,
+    "max_marks": 74,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 76,
+    "student_id": "STU105",
+    "subject": "History",
+    "marks_obtained": 60,
+    "max_marks": 63,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 65,
+    "student_id": "STU105",
+    "subject": "Mathematics",
+    "marks_obtained": 58,
+    "max_marks": 96,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 66,
+    "student_id": "STU105",
+    "subject": "Mathematics",
+    "marks_obtained": 47,
+    "max_marks": 79,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 67,
+    "student_id": "STU105",
+    "subject": "Physics",
+    "marks_obtained": 78,
+    "max_marks": 89,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 68,
+    "student_id": "STU105",
+    "subject": "Physics",
+    "marks_obtained": 37,
+    "max_marks": 51,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 87,
+    "student_id": "STU106",
+    "subject": "Biology",
+    "marks_obtained": 32,
+    "max_marks": 51,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 88,
+    "student_id": "STU106",
+    "subject": "Biology",
+    "marks_obtained": 32,
+    "max_marks": 62,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 85,
+    "student_id": "STU106",
+    "subject": "Chemistry",
+    "marks_obtained": 90,
+    "max_marks": 99,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 86,
+    "student_id": "STU106",
+    "subject": "Chemistry",
+    "marks_obtained": 50,
+    "max_marks": 52,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 95,
+    "student_id": "STU106",
+    "subject": "Computer Science",
+    "marks_obtained": 49,
+    "max_marks": 60,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 96,
+    "student_id": "STU106",
+    "subject": "Computer Science",
+    "marks_obtained": 51,
+    "max_marks": 88,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 89,
+    "student_id": "STU106",
+    "subject": "English",
+    "marks_obtained": 53,
+    "max_marks": 89,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 90,
+    "student_id": "STU106",
+    "subject": "English",
+    "marks_obtained": 40,
+    "max_marks": 65,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 93,
+    "student_id": "STU106",
+    "subject": "Geography",
+    "marks_obtained": 55,
+    "max_marks": 79,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 94,
+    "student_id": "STU106",
+    "subject": "Geography",
+    "marks_obtained": 72,
+    "max_marks": 99,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 91,
+    "student_id": "STU106",
+    "subject": "History",
+    "marks_obtained": 47,
+    "max_marks": 80,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 92,
+    "student_id": "STU106",
+    "subject": "History",
+    "marks_obtained": 56,
+    "max_marks": 86,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 81,
+    "student_id": "STU106",
+    "subject": "Mathematics",
+    "marks_obtained": 41,
+    "max_marks": 80,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 82,
+    "student_id": "STU106",
+    "subject": "Mathematics",
+    "marks_obtained": 82,
+    "max_marks": 97,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 83,
+    "student_id": "STU106",
+    "subject": "Physics",
+    "marks_obtained": 37,
+    "max_marks": 53,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 84,
+    "student_id": "STU106",
+    "subject": "Physics",
+    "marks_obtained": 36,
+    "max_marks": 64,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 103,
+    "student_id": "STU107",
+    "subject": "Biology",
+    "marks_obtained": 87,
+    "max_marks": 94,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 104,
+    "student_id": "STU107",
+    "subject": "Biology",
+    "marks_obtained": 38,
+    "max_marks": 65,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 101,
+    "student_id": "STU107",
+    "subject": "Chemistry",
+    "marks_obtained": 49,
+    "max_marks": 75,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 102,
+    "student_id": "STU107",
+    "subject": "Chemistry",
+    "marks_obtained": 45,
+    "max_marks": 54,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 111,
+    "student_id": "STU107",
+    "subject": "Computer Science",
+    "marks_obtained": 43,
+    "max_marks": 54,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 112,
+    "student_id": "STU107",
+    "subject": "Computer Science",
+    "marks_obtained": 66,
+    "max_marks": 91,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 105,
+    "student_id": "STU107",
+    "subject": "English",
+    "marks_obtained": 66,
+    "max_marks": 94,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 106,
+    "student_id": "STU107",
+    "subject": "English",
+    "marks_obtained": 84,
+    "max_marks": 93,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 109,
+    "student_id": "STU107",
+    "subject": "Geography",
+    "marks_obtained": 70,
+    "max_marks": 72,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 110,
+    "student_id": "STU107",
+    "subject": "Geography",
+    "marks_obtained": 61,
+    "max_marks": 77,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 107,
+    "student_id": "STU107",
+    "subject": "History",
+    "marks_obtained": 53,
+    "max_marks": 57,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 108,
+    "student_id": "STU107",
+    "subject": "History",
+    "marks_obtained": 45,
+    "max_marks": 86,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 97,
+    "student_id": "STU107",
+    "subject": "Mathematics",
+    "marks_obtained": 59,
+    "max_marks": 99,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 98,
+    "student_id": "STU107",
+    "subject": "Mathematics",
+    "marks_obtained": 40,
+    "max_marks": 69,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 99,
+    "student_id": "STU107",
+    "subject": "Physics",
+    "marks_obtained": 44,
+    "max_marks": 87,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 100,
+    "student_id": "STU107",
+    "subject": "Physics",
+    "marks_obtained": 58,
+    "max_marks": 69,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 119,
+    "student_id": "STU108",
+    "subject": "Biology",
+    "marks_obtained": 81,
+    "max_marks": 96,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 120,
+    "student_id": "STU108",
+    "subject": "Biology",
+    "marks_obtained": 62,
+    "max_marks": 91,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 117,
+    "student_id": "STU108",
+    "subject": "Chemistry",
+    "marks_obtained": 56,
+    "max_marks": 95,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 118,
+    "student_id": "STU108",
+    "subject": "Chemistry",
+    "marks_obtained": 49,
+    "max_marks": 77,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 127,
+    "student_id": "STU108",
+    "subject": "Computer Science",
+    "marks_obtained": 61,
+    "max_marks": 67,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 128,
+    "student_id": "STU108",
+    "subject": "Computer Science",
+    "marks_obtained": 61,
+    "max_marks": 65,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 121,
+    "student_id": "STU108",
+    "subject": "English",
+    "marks_obtained": 78,
+    "max_marks": 89,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 122,
+    "student_id": "STU108",
+    "subject": "English",
+    "marks_obtained": 79,
+    "max_marks": 99,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 125,
+    "student_id": "STU108",
+    "subject": "Geography",
+    "marks_obtained": 53,
+    "max_marks": 67,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 126,
+    "student_id": "STU108",
+    "subject": "Geography",
+    "marks_obtained": 37,
+    "max_marks": 65,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 123,
+    "student_id": "STU108",
+    "subject": "History",
+    "marks_obtained": 66,
+    "max_marks": 79,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 124,
+    "student_id": "STU108",
+    "subject": "History",
+    "marks_obtained": 85,
+    "max_marks": 96,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 113,
+    "student_id": "STU108",
+    "subject": "Mathematics",
+    "marks_obtained": 38,
+    "max_marks": 50,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 114,
+    "student_id": "STU108",
+    "subject": "Mathematics",
+    "marks_obtained": 46,
+    "max_marks": 81,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 115,
+    "student_id": "STU108",
+    "subject": "Physics",
+    "marks_obtained": 61,
+    "max_marks": 77,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 116,
+    "student_id": "STU108",
+    "subject": "Physics",
+    "marks_obtained": 74,
+    "max_marks": 90,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 135,
+    "student_id": "STU109",
+    "subject": "Biology",
+    "marks_obtained": 54,
+    "max_marks": 66,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 136,
+    "student_id": "STU109",
+    "subject": "Biology",
+    "marks_obtained": 50,
+    "max_marks": 67,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 133,
+    "student_id": "STU109",
+    "subject": "Chemistry",
+    "marks_obtained": 61,
+    "max_marks": 61,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 134,
+    "student_id": "STU109",
+    "subject": "Chemistry",
+    "marks_obtained": 53,
+    "max_marks": 63,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 143,
+    "student_id": "STU109",
+    "subject": "Computer Science",
+    "marks_obtained": 77,
+    "max_marks": 94,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 144,
+    "student_id": "STU109",
+    "subject": "Computer Science",
+    "marks_obtained": 90,
+    "max_marks": 91,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 137,
+    "student_id": "STU109",
+    "subject": "English",
+    "marks_obtained": 42,
+    "max_marks": 85,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 138,
+    "student_id": "STU109",
+    "subject": "English",
+    "marks_obtained": 53,
+    "max_marks": 83,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 141,
+    "student_id": "STU109",
+    "subject": "Geography",
+    "marks_obtained": 75,
+    "max_marks": 81,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 142,
+    "student_id": "STU109",
+    "subject": "Geography",
+    "marks_obtained": 64,
+    "max_marks": 98,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 139,
+    "student_id": "STU109",
+    "subject": "History",
+    "marks_obtained": 34,
+    "max_marks": 55,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 140,
+    "student_id": "STU109",
+    "subject": "History",
+    "marks_obtained": 74,
+    "max_marks": 96,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 129,
+    "student_id": "STU109",
+    "subject": "Mathematics",
+    "marks_obtained": 82,
+    "max_marks": 86,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 130,
+    "student_id": "STU109",
+    "subject": "Mathematics",
+    "marks_obtained": 70,
+    "max_marks": 92,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 131,
+    "student_id": "STU109",
+    "subject": "Physics",
+    "marks_obtained": 36,
+    "max_marks": 71,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 132,
+    "student_id": "STU109",
+    "subject": "Physics",
+    "marks_obtained": 60,
+    "max_marks": 81,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 151,
+    "student_id": "STU110",
+    "subject": "Biology",
+    "marks_obtained": 75,
+    "max_marks": 80,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 152,
+    "student_id": "STU110",
+    "subject": "Biology",
+    "marks_obtained": 63,
+    "max_marks": 83,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 149,
+    "student_id": "STU110",
+    "subject": "Chemistry",
+    "marks_obtained": 62,
+    "max_marks": 94,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 150,
+    "student_id": "STU110",
+    "subject": "Chemistry",
+    "marks_obtained": 57,
+    "max_marks": 69,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 159,
+    "student_id": "STU110",
+    "subject": "Computer Science",
+    "marks_obtained": 51,
+    "max_marks": 62,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 160,
+    "student_id": "STU110",
+    "subject": "Computer Science",
+    "marks_obtained": 51,
+    "max_marks": 57,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 153,
+    "student_id": "STU110",
+    "subject": "English",
+    "marks_obtained": 73,
+    "max_marks": 77,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 154,
+    "student_id": "STU110",
+    "subject": "English",
+    "marks_obtained": 57,
+    "max_marks": 71,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 157,
+    "student_id": "STU110",
+    "subject": "Geography",
+    "marks_obtained": 47,
+    "max_marks": 66,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 158,
+    "student_id": "STU110",
+    "subject": "Geography",
+    "marks_obtained": 51,
+    "max_marks": 57,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 155,
+    "student_id": "STU110",
+    "subject": "History",
+    "marks_obtained": 76,
+    "max_marks": 94,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 156,
+    "student_id": "STU110",
+    "subject": "History",
+    "marks_obtained": 52,
+    "max_marks": 67,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 145,
+    "student_id": "STU110",
+    "subject": "Mathematics",
+    "marks_obtained": 68,
+    "max_marks": 81,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 146,
+    "student_id": "STU110",
+    "subject": "Mathematics",
+    "marks_obtained": 51,
+    "max_marks": 100,
+    "semester": "Semester 2"
+  },
+  {
+    "id": 147,
+    "student_id": "STU110",
+    "subject": "Physics",
+    "marks_obtained": 36,
+    "max_marks": 55,
+    "semester": "Semester 1"
+  },
+  {
+    "id": 148,
+    "student_id": "STU110",
+    "subject": "Physics",
+    "marks_obtained": 57,
+    "max_marks": 64,
+    "semester": "Semester 2"
+  }
+]

@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 1,
+    "student_id": "STU101",
+    "subject": "Biology",
+    "assignment_title": "Chemistry Equations - Biology",
+    "due_date": "2025-06-01",
+    "status": "Completed"
+  },
+  {
+    "id": 2,
+    "student_id": "STU101",
+    "subject": "Mathematics",
+    "assignment_title": "Geometry Theorems Proof - Mathematics",
+    "due_date": "2025-06-04",
+    "status": "Completed"
+  },
+  {
+    "id": 3,
+    "student_id": "STU101",
+    "subject": "Biology",
+    "assignment_title": "Physics Lab Report - Biology",
+    "due_date": "2025-06-07",
+    "status": "Completed"
+  },
+  {
+    "id": 4,
+    "student_id": "STU101",
+    "subject": "Physics",
+    "assignment_title": "Chemistry Equations - Physics",
+    "due_date": "2025-06-10",
+    "status": "Completed"
+  },
+  {
+    "id": 5,
+    "student_id": "STU101",
+    "subject": "English",
+    "assignment_title": "Geometry Theorems Proof - English",
+    "due_date": "2025-06-13",
+    "status": "Completed"
+  },
+  {
+    "id": 6,
+    "student_id": "STU101",
+    "subject": "Geography",
+    "assignment_title": "Python Programming Task - Geography",
+    "due_date": "2025-06-16",
+    "status": "Completed"
+  },
+  {
+    "id": 7,
+    "student_id": "STU101",
+    "subject": "Biology",
+    "assignment_title": "Python Programming Task - Biology",
+    "due_date": "2025-06-19",
+    "status": "Completed"
+  },
+  {
+    "id": 8,
+    "student_id": "STU101",
+    "subject": "Geography",
+    "assignment_title": "Biology Diagram Drawing - Geography",
+    "due_date": "2025-06-22",
+    "status": "Completed"
+  },
+  {
+    "id": 9,
+    "student_id": "STU101",
+    "subject": "Chemistry",
+    "assignment_title": "Physics Lab Report - Chemistry",
+    "due_date": "2025-06-25",
+    "status": "Completed"
+  },
+  {
+    "id": 10,
+    "student_id": "STU101",
+    "subject": "Geography",
+    "assignment_title": "World War II Analysis - Geography",
+    "due_date": "2025-06-28",
+    "status": "Completed"
+  },
+  {
+    "id": 11,
+    "student_id": "STU101",
+    "subject": "English",
+    "assignment_title": "Algebra Problem Set - English",
+    "due_date": "2025-07-01",
+    "status": "Completed"
+  },
+  {
+    "id": 12,
+    "student_id": "STU101",
+    "subject": "English",
+    "assignment_title": "Electromagnetism Quiz - English",
+    "due_date": "2025-07-04",
+    "status": "Completed"
+  },
+  {
+    "id": 13,
+    "student_id": "STU101",
+    "subject": "Computer Science",
+    "assignment_title": "Chemistry Equations - Computer Science",
+    "due_date": "2025-07-07",
+    "status": "Completed"
+  },
+  {
+    "id": 14,
+    "student_id": "STU101",
+    "subject": "Computer Science",
+    "assignment_title": "World War II Analysis - Computer Science",
+    "due_date": "2025-07-10",
+    "status": "Completed"
+  },
+  {
+    "id": 15,
+    "student_id": "STU101",
+    "subject": "Geography",
+    "assignment_title": "Python Programming Task - Geography",
+    "due_date": "2025-07-13",
+    "status": "Completed"
+  },
+  {
+    "id": 16,
+    "student_id": "STU101",
+    "subject": "Biology",
+    "assignment_title": "Biology Diagram Drawing - Biology",
+    "due_date": "2025-07-16",
+    "status": "Completed"
+  },
+  {
+    "id": 17,
+    "student_id": "STU101",
+    "subject": "Biology",
+    "assignment_title": "Map Plotting Exercise - Biology",
+    "due_date": "2025-07-19",
+    "status": "Pending"
+  },
+  {
+    "id": 18,
+    "student_id": "STU101",
+    "subject": "Geography",
+    "assignment_title": "Map Plotting Exercise - Geography",
+    "due_date": "2025-07-22",
+    "status": "Completed"
+  },
+  {
+    "id": 19,
+    "student_id": "STU101",
+    "subject": "Chemistry",
+    "assignment_title": "Python Programming Task - Chemistry",
+    "due_date": "2025-07-25",
+    "status": "Completed"
+  },
+  {
+    "id": 20,
+    "student_id": "STU101",
+    "subject": "Chemistry",
+    "assignment_title": "Geometry Theorems Proof - Chemistry",
+    "due_date": "2025-07-28",
+    "status": "Completed"
+  },
+  {
+    "id": 21,
+    "student_id": "STU102",
+    "subject": "History",
+    "assignment_title": "Physics Lab Report - History",
+    "due_date": "2025-06-01",
+    "status": "Pending"
+  },
+  {
+    "id": 22,
+    "student_id": "STU102",
+    "subject": "Physics",
+    "assignment_title": "Geometry Theorems Proof - Physics",
+    "due_date": "2025-06-04",
+    "status": "Pending"
+  },
+  {
+    "id": 23,
+    "student_id": "STU102",
+    "subject": "Mathematics",
+    "assignment_title": "Chemistry Equations - Mathematics",
+    "due_date": "2025-06-07",
+    "status": "Pending"
+  },
+  {
+    "id": 24,
+    "student_id": "STU102",
+    "subject": "Chemistry",
+    "assignment_title": "Physics Lab Report - Chemistry",
+    "due_date": "2025-06-10",
+    "status": "Pending"
+  },
+  {
+    "id": 25,
+    "student_id": "STU102",
+    "subject": "English",
+    "assignment_title": "World War II Analysis - English",
+    "due_date": "2025-06-13",
+    "status": "Pending"
+  },
+  {
+    "id": 26,
+    "student_id": "STU102",
+    "subject": "Physics",
+    "assignment_title": "World War II Analysis - Physics",
+    "due_date": "2025-06-16",
+    "status": "Pending"
+  },
+  {
+    "id": 27,
+    "student_id": "STU102",
+    "subject": "History",
+    "assignment_title": "Python Programming Task - History",
+    "due_date": "2025-06-19",
+    "status": "Completed"
+  },
+  {
+    "id": 28,
+    "student_id": "STU102",
+    "subject": "Physics",
+    "assignment_title": "Biology Diagram Drawing - Physics",
+    "due_date": "2025-06-22",
+    "status": "Pending"
+  },
+  {
+    "id": 29,
+    "student_id": "STU102",
+    "subject": "Biology",
+    "assignment_title": "Physics Lab Report - Biology",
+    "due_date": "2025-06-25",
+    "status": "Pending"
+  },
+  {
+    "id": 30,
+    "student_id": "STU102",
+    "subject": "Physics",
+    "assignment_title": "Physics Lab Report - Physics",
+    "due_date": "2025-06-28",
+    "status": "Pending"
+  },
+  {
+    "id": 31,
+    "student_id": "STU102",
+    "subject": "Chemistry",
+    "assignment_title": "Essay on Shakespeare - Chemistry",
+    "due_date": "2025-07-01",
+    "status": "Completed"
+  },
+  {
+    "id": 32,
+    "student_id": "STU102",
+    "subject": "Mathematics",
+    "assignment_title": "World War II Analysis - Mathematics",
+    "due_date": "2025-07-04",
+    "status": "Completed"
+  },
+  {
+    "id": 33,
+    "student_id": "STU102",
+    "subject": "English",
+    "assignment_title": "World War II Analysis - English",
+    "due_date": "2025-07-07",
+    "status": "Pending"
+  },
+  {
+    "id": 34,
+    "student_id": "STU102",
+    "subject": "Geography",
+    "assignment_title": "Chemistry Equations - Geography",
+    "due_date": "2025-07-10",
+    "status": "Completed"
+  },
+  {
+    "id": 35,
+    "student_id": "STU102",
+    "subject": "Geography",
+    "assignment_title": "Electromagnetism Quiz - Geography",
+    "due_date": "2025-07-13",
+    "status": "Completed"
+  },
+  {
+    "id": 36,
+    "student_id": "STU102",
+    "subject": "Chemistry",
+    "assignment_title": "Chemistry Equations - Chemistry",
+    "due_date": "2025-07-16",
+    "status": "Completed"
+  },
+  {
+    "id": 37,
+    "student_id": "STU102",
+    "subject": "Geography",
+    "assignment_title": "Electromagnetism Quiz - Geography",
+    "due_date": "2025-07-19",
+    "status": "Completed"
+  },
+  {
+    "id": 38,
+    "student_id": "STU102",
+    "subject": "Computer Science",
+    "assignment_title": "Electromagnetism Quiz - Computer Science",
+    "due_date": "2025-07-22",
+    "status": "Completed"
+  },
+  {
+    "id": 39,
+    "student_id": "STU102",
+    "subject": "Biology",
+    "assignment_title": "Python Programming Task - Biology",
+    "due_date": "2025-07-25",
+    "status": "Pending"
+  },
+  {
+    "id": 40,
+    "student_id": "STU102",
+    "subject": "Computer Science",
+    "assignment_title": "Essay on Shakespeare - Computer Science",
+    "due_date": "2025-07-28",
+    "status": "Completed"
+  },
+  {
+    "id": 41,
+    "student_id": "STU103",
+    "subject": "Computer Science",
+    "assignment_title": "Essay on Shakespeare - Computer Science",
+    "due_date": "2025-06-01",
+    "status": "Completed"
+  },
+  {
+    "id": 42,
+    "student_id": "STU103",
+    "subject": "Physics",
+    "assignment_title": "Python Programming Task - Physics",
+    "due_date": "2025-06-04",
+    "status": "Pending"
+  },
+  {
+    "id": 43,
+    "student_id": "STU103",
+    "subject": "English",
+    "assignment_title": "Map Plotting Exercise - English",
+    "due_date": "2025-06-07",
+    "status": "Pending"
+  },
+  {
+    "id": 44,
+    "student_id": "STU103",
+    "subject": "Computer Science",
+    "assignment_title": "Essay on Shakespeare - Computer Science",
+    "due_date": "2025-06-10",
+    "status": "Completed"
+  },
+  {
+    "id": 45,
+    "student_id": "STU103",
+    "subject": "Geography",
+    "assignment_title": "Python Programming Task - Geography",
+    "due_date": "2025-06-13",
+    "status": "Completed"
+  },
+  {
+    "id": 46,
+    "student_id": "STU103",
+    "subject": "Biology",
+    "assignment_title": "Map Plotting Exercise - Biology",
+    "due_date": "2025-06-16",
+    "status": "Pending"
+  },
+  {
+    "id": 47,
+    "student_id": "STU103",
+    "subject": "English",
+    "assignment_title": "Essay on Shakespeare - English",
+    "due_date": "2025-06-19",
+    "status": "Completed"
+  },
+  {
+    "id": 48,
+    "student_id": "STU103",
+    "subject": "Geography",
+    "assignment_title": "Essay on Shakespeare - Geography",
+    "due_date": "2025-06-22",
+    "status": "Completed"
+  },
+  {
+    "id": 49,
+    "student_id": "STU103",
+    "subject": "Mathematics",
+    "assignment_title": "Electromagnetism Quiz - Mathematics",
+    "due_date": "2025-06-25",
+    "status": "Pending"
+  },
+  {
+    "id": 50,
+    "student_id": "STU103",
+    "subject": "English",
+    "assignment_title": "Biology Diagram Drawing - English",
+    "due_date": "2025-06-28",
+    "status": "Pending"
+  },
+  {
+    "id": 51,
+    "student_id": "STU103",
+    "subject": "Biology",
+    "assignment_title": "Biology Diagram Drawing - Biology",
+    "due_date": "2025-07-01",
+    "status": "Pending"
+  },
+  {
+    "id": 52,
+    "student_id": "STU103",
+    "subject": "Chemistry",
+    "assignment_title": "Physics Lab Report - Chemistry",
+    "due_date": "2025-07-04",
+    "status": "Completed"
+  },
+  {
+    "id": 53,
+    "student_id": "STU103",
+    "subject": "English",
+    "assignment_title": "Python Programming Task - English",
+    "due_date": "2025-07-07",
+    "status": "Completed"
+  },
+  {
+    "id": 54,
+    "student_id": "STU103",
+    "subject": "History",
+    "assignment_title": "Chemistry Equations - History",
+    "due_date": "2025-07-10",
+    "status": "Completed"
+  },
+  {
+    "id": 55,
+    "student_id": "STU103",
+    "subject": "English",
+    "assignment_title": "World War II Analysis - English",
+    "due_date": "2025-07-13",
+    "status": "Pending"
+  },
+  {
+    "id": 56,
+    "student_id": "STU103",
+    "subject": "Chemistry",
+    "assignment_title": "Biology Diagram Drawing - Chemistry",
+    "due_date": "2025-07-16",
+    "status": "Completed"
+  },
+  {
+    "id": 57,
+    "student_id": "STU103",
+    "subject": "History",
+    "assignment_title": "Geometry Theorems Proof - History",
+    "due_date": "2025-07-19",
+    "status": "Pending"
+  },
+  {
+    "id": 58,
+    "student_id": "STU103",
+    "subject": "Chemistry",
+    "assignment_title": "Essay on Shakespeare - Chemistry",
+    "due_date": "2025-07-22",
+    "status": "Pending"
+  },
+  {
+    "id": 59,
+    "student_id": "STU103",
+    "subject": "English",
+    "assignment_title": "World War II Analysis - English",
+    "due_date": "2025-07-25",
+    "status": "Completed"
+  },
+  {
+    "id": 60,
+    "student_id": "STU103",
+    "subject": "Computer Science",
+    "assignment_title": "Physics Lab Report - Computer Science",
+    "due_date": "2025-07-28",
+    "status": "Completed"
+  },
+  {
+    "id": 61,
+    "student_id": "STU104",
+    "subject": "Biology",
+    "assignment_title": "Map Plotting Exercise - Biology",
+    "due_date": "2025-06-01",
+    "status": "Pending"
+  },
+  {
+    "id": 62,
+    "student_id": "STU104",
+    "subject": "Physics",
+    "assignment_title": "Map Plotting Exercise - Physics",
+    "due_date": "2025-06-04",
+    "status": "Completed"
+  },
+  {
+    "id": 63,
+    "student_id": "STU104",
+    "subject": "English",
+    "assignment_title": "Geometry Theorems Proof - English",
+    "due_date": "2025-06-07",
+    "status": "Completed"
+  },
+  {
+    "id": 64,
+    "student_id": "STU104",
+    "subject": "Computer Science",
+    "assignment_title": "World War II Analysis - Computer Science",
+    "due_date": "2025-06-10",
+    "status": "Pending"
+  },
+  {
+    "id": 65,
+    "student_id": "STU104",
+    "subject": "Geography",
+    "assignment_title": "World War II Analysis - Geography",
+    "due_date": "2025-06-13",
+    "status": "Completed"
+  },
+  {
+    "id": 66,
+    "student_id": "STU104",
+    "subject": "Biology",
+    "assignment_title": "Python Programming Task - Biology",
+    "due_date": "2025-06-16",
+    "status": "Completed"
+  },
+  {
+    "id": 67,
+    "student_id": "STU104",
+    "subject": "History",
+    "assignment_title": "Electromagnetism Quiz - History",
+    "due_date": "2025-06-19",
+    "status": "Completed"
+  },
+  {
+    "id": 68,
+    "student_id": "STU104",
+    "subject": "Physics",
+    "assignment_title": "Python Programming Task - Physics",
+    "due_date": "2025-06-22",
+    "status": "Pending"
+  },
+  {
+    "id": 69,
+    "student_id": "STU104",
+    "subject": "Geography",
+    "assignment_title": "Physics Lab Report - Geography",
+    "due_date": "2025-06-25",
+    "status": "Completed"
+  },
+  {
+    "id": 70,
+    "student_id": "STU104",
+    "subject": "Mathematics",
+    "assignment_title": "Algebra Problem Set - Mathematics",
+    "due_date": "2025-06-28",
+    "status": "Pending"
+  },
+  {
+    "id": 71,
+    "student_id": "STU104",
+    "subject": "Computer Science",
+    "assignment_title": "Physics Lab Report - Computer Science",
+    "due_date": "2025-07-01",
+    "status": "Completed"
+  },
+  {
+    "id": 72,
+    "student_id": "STU104",
+    "subject": "Biology",
+    "assignment_title": "Geometry Theorems Proof - Biology",
+    "due_date": "2025-07-04",
+    "status": "Completed"
+  },
+  {
+    "id": 73,
+    "student_id": "STU104",
+    "subject": "Geography",
+    "assignment_title": "Python Programming Task - Geography",
+    "due_date": "2025-07-07",
+    "status": "Pending"
+  },
+  {
+    "id": 74,
+    "student_id": "STU104",
+    "subject": "Geography",
+    "assignment_title": "Electromagnetism Quiz - Geography",
+    "due_date": "2025-07-10",
+    "status": "Completed"
+  },
+  {
+    "id": 75,
+    "student_id": "STU104",
+    "subject": "Geography",
+    "assignment_title": "Physics Lab Report - Geography",
+    "due_date": "2025-07-13",
+    "status": "Pending"
+  },
+  {
+    "id": 76,
+    "student_id": "STU104",
+    "subject": "Geography",
+    "assignment_title": "Essay on Shakespeare - Geography",
+    "due_date": "2025-07-16",
+    "status": "Completed"
+  },
+  {
+    "id": 77,
+    "student_id": "STU104",
+    "subject": "History",
+    "assignment_title": "Biology Diagram Drawing - History",
+    "due_date": "2025-07-19",
+    "status": "Pending"
+  },
+  {
+    "id": 78,
+    "student_id": "STU104",
+    "subject": "Computer Science",
+    "assignment_title": "Biology Diagram Drawing - Computer Science",
+    "due_date": "2025-07-22",
+    "status": "Pending"
+  },
+  {
+    "id": 79,
+    "student_id": "STU104",
+    "subject": "Physics",
+    "assignment_title": "World War II Analysis - Physics",
+    "due_date": "2025-07-25",
+    "status": "Pending"
+  },
+  {
+    "id": 80,
+    "student_id": "STU104",
+    "subject": "Mathematics",
+    "assignment_title": "Map Plotting Exercise - Mathematics",
+    "due_date": "2025-07-28",
+    "status": "Pending"
+  },
+  {
+    "id": 81,
+    "student_id": "STU105",
+    "subject": "Biology",
+    "assignment_title": "Physics Lab Report - Biology",
+    "due_date": "2025-06-01",
+    "status": "Pending"
+  },
+  {
+    "id": 82,
+    "student_id": "STU105",
+    "subject": "Physics",
+    "assignment_title": "Biology Diagram Drawing - Physics",
+    "due_date": "2025-06-04",
+    "status": "Completed"
+  },
+  {
+    "id": 83,
+    "student_id": "STU105",
+    "subject": "Mathematics",
+    "assignment_title": "World War II Analysis - Mathematics",
+    "due_date": "2025-06-07",
+    "status": "Completed"
+  },
+  {
+    "id": 84,
+    "student_id": "STU105",
+    "subject": "Chemistry",
+    "assignment_title": "Electromagnetism Quiz - Chemistry",
+    "due_date": "2025-06-10",
+    "status": "Completed"
+  },
+  {
+    "id": 85,
+    "student_id": "STU105",
+    "subject": "Physics",
+    "assignment_title": "Geometry Theorems Proof - Physics",
+    "due_date": "2025-06-13",
+    "status": "Completed"
+  },
+  {
+    "id": 86,
+    "student_id": "STU105",
+    "subject": "Biology",
+    "assignment_title": "Biology Diagram Drawing - Biology",
+    "due_date": "2025-06-16",
+    "status": "Pending"
+  },
+  {
+    "id": 87,
+    "student_id": "STU105",
+    "subject": "Chemistry",
+    "assignment_title": "Electromagnetism Quiz - Chemistry",
+    "due_date": "2025-06-19",
+    "status": "Completed"
+  },
+  {
+    "id": 88,
+    "student_id": "STU105",
+    "subject": "English",
+    "assignment_title": "Chemistry Equations - English",
+    "due_date": "2025-06-22",
+    "status": "Completed"
+  },
+  {
+    "id": 89,
+    "student_id": "STU105",
+    "subject": "English",
+    "assignment_title": "Chemistry Equations - English",
+    "due_date": "2025-06-25",
+    "status": "Completed"
+  },
+  {
+    "id": 90,
+    "student_id": "STU105",
+    "subject": "Mathematics",
+    "assignment_title": "Chemistry Equations - Mathematics",
+    "due_date": "2025-06-28",
+    "status": "Completed"
+  },
+  {
+    "id": 91,
+    "student_id": "STU105",
+    "subject": "History",
+    "assignment_title": "Biology Diagram Drawing - History",
+    "due_date": "2025-07-01",
+    "status": "Pending"
+  },
+  {
+    "id": 92,
+    "student_id": "STU105",
+    "subject": "Mathematics",
+    "assignment_title": "Chemistry Equations - Mathematics",
+    "due_date": "2025-07-04",
+    "status": "Pending"
+  },
+  {
+    "id": 93,
+    "student_id": "STU105",
+    "subject": "Mathematics",
+    "assignment_title": "Chemistry Equations - Mathematics",
+    "due_date": "2025-07-07",
+    "status": "Pending"
+  },
+  {
+    "id": 94,
+    "student_id": "STU105",
+    "subject": "Physics",
+    "assignment_title": "Physics Lab Report - Physics",
+    "due_date": "2025-07-10",
+    "status": "Pending"
+  },
+  {
+    "id": 95,
+    "student_id": "STU105",
+    "subject": "Computer Science",
+    "assignment_title": "World War II Analysis - Computer Science",
+    "due_date": "2025-07-13",
+    "status": "Completed"
+  },
+  {
+    "id": 96,
+    "student_id": "STU105",
+    "subject": "Computer Science",
+    "assignment_title": "Geometry Theorems Proof - Computer Science",
+    "due_date": "2025-07-16",
+    "status": "Completed"
+  },
+  {
+    "id": 97,
+    "student_id": "STU105",
+    "subject": "Mathematics",
+    "assignment_title": "Geometry Theorems Proof - Mathematics",
+    "due_date": "2025-07-19",
+    "status": "Pending"
+  },
+  {
+    "id": 98,
+    "student_id": "STU105",
+    "subject": "Computer Science",
+    "assignment_title": "Algebra Problem Set - Computer Science",
+    "due_date": "2025-07-22",
+    "status": "Completed"
+  },
+  {
+    "id": 99,
+    "student_id": "STU105",
+    "subject": "Computer Science",
+    "assignment_title": "Map Plotting Exercise - Computer Science",
+    "due_date": "2025-07-25",
+    "status": "Pending"
+  },
+  {
+    "id": 100,
+    "student_id": "STU105",
+    "subject": "Physics",
+    "assignment_title": "Python Programming Task - Physics",
+    "due_date": "2025-07-28",
+    "status": "Pending"
+  },
+  {
+    "id": 101,
+    "student_id": "STU106",
+    "subject": "Physics",
+    "assignment_title": "Physics Lab Report - Physics",
+    "due_date": "2025-06-01",
+    "status": "Pending"
+  },
+  {
+    "id": 102,
+    "student_id": "STU106",
+    "subject": "Chemistry",
+    "assignment_title": "Physics Lab Report - Chemistry",
+    "due_date": "2025-06-04",
+    "status": "Completed"
+  },
+  {
+    "id": 103,
+    "student_id": "STU106",
+    "subject": "English",
+    "assignment_title": "Electromagnetism Quiz - English",
+    "due_date": "2025-06-07",
+    "status": "Pending"
+  },
+  {
+    "id": 104,
+    "student_id": "STU106",
+    "subject": "Geography",
+    "assignment_title": "Electromagnetism Quiz - Geography",
+    "due_date": "2025-06-10",
+    "status": "Pending"
+  },
+  {
+    "id": 105,
+    "student_id": "STU106",
+    "subject": "Computer Science",
+    "assignment_title": "Geometry Theorems Proof - Computer Science",
+    "due_date": "2025-06-13",
+    "status": "Pending"
+  },
+  {
+    "id": 106,
+    "student_id": "STU106",
+    "subject": "Physics",
+    "assignment_title": "Physics Lab Report - Physics",
+    "due_date": "2025-06-16",
+    "status": "Completed"
+  },
+  {
+    "id": 107,
+    "student_id": "STU106",
+    "subject": "Geography",
+    "assignment_title": "Python Programming Task - Geography",
+    "due_date": "2025-06-19",
+    "status": "Completed"
+  },
+  {
+    "id": 108,
+    "student_id": "STU106",
+    "subject": "Geography",
+    "assignment_title": "World War II Analysis - Geography",
+    "due_date": "2025-06-22",
+    "status": "Pending"
+  },
+  {
+    "id": 109,
+    "student_id": "STU106",
+    "subject": "Geography",
+    "assignment_title": "Map Plotting Exercise - Geography",
+    "due_date": "2025-06-25",
+    "status": "Completed"
+  },
+  {
+    "id": 110,
+    "student_id": "STU106",
+    "subject": "History",
+    "assignment_title": "Map Plotting Exercise - History",
+    "due_date": "2025-06-28",
+    "status": "Pending"
+  },
+  {
+    "id": 111,
+    "student_id": "STU106",
+    "subject": "English",
+    "assignment_title": "World War II Analysis - English",
+    "due_date": "2025-07-01",
+    "status": "Completed"
+  },
+  {
+    "id": 112,
+    "student_id": "STU106",
+    "subject": "Computer Science",
+    "assignment_title": "Physics Lab Report - Computer Science",
+    "due_date": "2025-07-04",
+    "status": "Completed"
+  },
+  {
+    "id": 113,
+    "student_id": "STU106",
+    "subject": "Physics",
+    "assignment_title": "Physics Lab Report - Physics",
+    "due_date": "2025-07-07",
+    "status": "Pending"
+  },
+  {
+    "id": 114,
+    "student_id": "STU106",
+    "subject": "Physics",
+    "assignment_title": "World War II Analysis - Physics",
+    "due_date": "2025-07-10",
+    "status": "Completed"
+  },
+  {
+    "id": 115,
+    "student_id": "STU106",
+    "subject": "Mathematics",
+    "assignment_title": "Electromagnetism Quiz - Mathematics",
+    "due_date": "2025-07-13",
+    "status": "Pending"
+  },
+  {
+    "id": 116,
+    "student_id": "STU106",
+    "subject": "Physics",
+    "assignment_title": "Map Plotting Exercise - Physics",
+    "due_date": "2025-07-16",
+    "status": "Pending"
+  },
+  {
+    "id": 117,
+    "student_id": "STU106",
+    "subject": "Geography",
+    "assignment_title": "Algebra Problem Set - Geography",
+    "due_date": "2025-07-19",
+    "status": "Pending"
+  },
+  {
+    "id": 118,
+    "student_id": "STU106",
+    "subject": "English",
+    "assignment_title": "World War II Analysis - English",
+    "due_date": "2025-07-22",
+    "status": "Completed"
+  },
+  {
+    "id": 119,
+    "student_id": "STU106",
+    "subject": "Biology",
+    "assignment_title": "Chemistry Equations - Biology",
+    "due_date": "2025-07-25",
+    "status": "Pending"
+  },
+  {
+    "id": 120,
+    "student_id": "STU106",
+    "subject": "Biology",
+    "assignment_title": "Physics Lab Report - Biology",
+    "due_date": "2025-07-28",
+    "status": "Pending"
+  },
+  {
+    "id": 121,
+    "student_id": "STU107",
+    "subject": "History",
+    "assignment_title": "Physics Lab Report - History",
+    "due_date": "2025-06-01",
+    "status": "Pending"
+  },
+  {
+    "id": 122,
+    "student_id": "STU107",
+    "subject": "Biology",
+    "assignment_title": "Map Plotting Exercise - Biology",
+    "due_date": "2025-06-04",
+    "status": "Completed"
+  },
+  {
+    "id": 123,
+    "student_id": "STU107",
+    "subject": "English",
+    "assignment_title": "Algebra Problem Set - English",
+    "due_date": "2025-06-07",
+    "status": "Completed"
+  },
+  {
+    "id": 124,
+    "student_id": "STU107",
+    "subject": "English",
+    "assignment_title": "Essay on Shakespeare - English",
+    "due_date": "2025-06-10",
+    "status": "Pending"
+  },
+  {
+    "id": 125,
+    "student_id": "STU107",
+    "subject": "History",
+    "assignment_title": "Algebra Problem Set - History",
+    "due_date": "2025-06-13",
+    "status": "Completed"
+  },
+  {
+    "id": 126,
+    "student_id": "STU107",
+    "subject": "Chemistry",
+    "assignment_title": "Electromagnetism Quiz - Chemistry",
+    "due_date": "2025-06-16",
+    "status": "Pending"
+  },
+  {
+    "id": 127,
+    "student_id": "STU107",
+    "subject": "Physics",
+    "assignment_title": "Chemistry Equations - Physics",
+    "due_date": "2025-06-19",
+    "status": "Completed"
+  },
+  {
+    "id": 128,
+    "student_id": "STU107",
+    "subject": "Physics",
+    "assignment_title": "Geometry Theorems Proof - Physics",
+    "due_date": "2025-06-22",
+    "status": "Completed"
+  },
+  {
+    "id": 129,
+    "student_id": "STU107",
+    "subject": "Geography",
+    "assignment_title": "Map Plotting Exercise - Geography",
+    "due_date": "2025-06-25",
+    "status": "Pending"
+  },
+  {
+    "id": 130,
+    "student_id": "STU107",
+    "subject": "History",
+    "assignment_title": "Chemistry Equations - History",
+    "due_date": "2025-06-28",
+    "status": "Pending"
+  },
+  {
+    "id": 131,
+    "student_id": "STU107",
+    "subject": "English",
+    "assignment_title": "World War II Analysis - English",
+    "due_date": "2025-07-01",
+    "status": "Completed"
+  },
+  {
+    "id": 132,
+    "student_id": "STU107",
+    "subject": "Mathematics",
+    "assignment_title": "Chemistry Equations - Mathematics",
+    "due_date": "2025-07-04",
+    "status": "Completed"
+  },
+  {
+    "id": 133,
+    "student_id": "STU107",
+    "subject": "Mathematics",
+    "assignment_title": "Physics Lab Report - Mathematics",
+    "due_date": "2025-07-07",
+    "status": "Pending"
+  },
+  {
+    "id": 134,
+    "student_id": "STU107",
+    "subject": "Computer Science",
+    "assignment_title": "Map Plotting Exercise - Computer Science",
+    "due_date": "2025-07-10",
+    "status": "Pending"
+  },
+  {
+    "id": 135,
+    "student_id": "STU107",
+    "subject": "Computer Science",
+    "assignment_title": "Map Plotting Exercise - Computer Science",
+    "due_date": "2025-07-13",
+    "status": "Pending"
+  },
+  {
+    "id": 136,
+    "student_id": "STU107",
+    "subject": "Biology",
+    "assignment_title": "Geometry Theorems Proof - Biology",
+    "due_date": "2025-07-16",
+    "status": "Completed"
+  },
+  {
+    "id": 137,
+    "student_id": "STU107",
+    "subject": "History",
+    "assignment_title": "Map Plotting Exercise - History",
+    "due_date": "2025-07-19",
+    "status": "Completed"
+  },
+  {
+    "id": 138,
+    "student_id": "STU107",
+    "subject": "English",
+    "assignment_title": "Electromagnetism Quiz - English",
+    "due_date": "2025-07-22",
+    "status": "Pending"
+  },
+  {
+    "id": 139,
+    "student_id": "STU107",
+    "subject": "English",
+    "assignment_title": "Algebra Problem Set - English",
+    "due_date": "2025-07-25",
+    "status": "Completed"
+  },
+  {
+    "id": 140,
+    "student_id": "STU107",
+    "subject": "Geography",
+    "assignment_title": "Electromagnetism Quiz - Geography",
+    "due_date": "2025-07-28",
+    "status": "Completed"
+  },
+  {
+    "id": 141,
+    "student_id": "STU108",
+    "subject": "Mathematics",
+    "assignment_title": "Biology Diagram Drawing - Mathematics",
+    "due_date": "2025-06-01",
+    "status": "Pending"
+  },
+  {
+    "id": 142,
+    "student_id": "STU108",
+    "subject": "Biology",
+    "assignment_title": "Chemistry Equations - Biology",
+    "due_date": "2025-06-04",
+    "status": "Pending"
+  },
+  {
+    "id": 143,
+    "student_id": "STU108",
+    "subject": "English",
+    "assignment_title": "World War II Analysis - English",
+    "due_date": "2025-06-07",
+    "status": "Completed"
+  },
+  {
+    "id": 144,
+    "student_id": "STU108",
+    "subject": "Mathematics",
+    "assignment_title": "Python Programming Task - Mathematics",
+    "due_date": "2025-06-10",
+    "status": "Pending"
+  },
+  {
+    "id": 145,
+    "student_id": "STU108",
+    "subject": "Chemistry",
+    "assignment_title": "Chemistry Equations - Chemistry",
+    "due_date": "2025-06-13",
+    "status": "Pending"
+  },
+  {
+    "id": 146,
+    "student_id": "STU108",
+    "subject": "Biology",
+    "assignment_title": "Geometry Theorems Proof - Biology",
+    "due_date": "2025-06-16",
+    "status": "Pending"
+  },
+  {
+    "id": 147,
+    "student_id": "STU108",
+    "subject": "Physics",
+    "assignment_title": "Map Plotting Exercise - Physics",
+    "due_date": "2025-06-19",
+    "status": "Completed"
+  },
+  {
+    "id": 148,
+    "student_id": "STU108",
+    "subject": "Geography",
+    "assignment_title": "Algebra Problem Set - Geography",
+    "due_date": "2025-06-22",
+    "status": "Pending"
+  },
+  {
+    "id": 149,
+    "student_id": "STU108",
+    "subject": "Physics",
+    "assignment_title": "World War II Analysis - Physics",
+    "due_date": "2025-06-25",
+    "status": "Pending"
+  },
+  {
+    "id": 150,
+    "student_id": "STU108",
+    "subject": "Geography",
+    "assignment_title": "Map Plotting Exercise - Geography",
+    "due_date": "2025-06-28",
+    "status": "Pending"
+  },
+  {
+    "id": 151,
+    "student_id": "STU108",
+    "subject": "Physics",
+    "assignment_title": "Map Plotting Exercise - Physics",
+    "due_date": "2025-07-01",
+    "status": "Completed"
+  },
+  {
+    "id": 152,
+    "student_id": "STU108",
+    "subject": "History",
+    "assignment_title": "Chemistry Equations - History",
+    "due_date": "2025-07-04",
+    "status": "Pending"
+  },
+  {
+    "id": 153,
+    "student_id": "STU108",
+    "subject": "History",
+    "assignment_title": "Physics Lab Report - History",
+    "due_date": "2025-07-07",
+    "status": "Pending"
+  },
+  {
+    "id": 154,
+    "student_id": "STU108",
+    "subject": "Physics",
+    "assignment_title": "Biology Diagram Drawing - Physics",
+    "due_date": "2025-07-10",
+    "status": "Pending"
+  },
+  {
+    "id": 155,
+    "student_id": "STU108",
+    "subject": "Geography",
+    "assignment_title": "Geometry Theorems Proof - Geography",
+    "due_date": "2025-07-13",
+    "status": "Completed"
+  },
+  {
+    "id": 156,
+    "student_id": "STU108",
+    "subject": "Geography",
+    "assignment_title": "Essay on Shakespeare - Geography",
+    "due_date": "2025-07-16",
+    "status": "Pending"
+  },
+  {
+    "id": 157,
+    "student_id": "STU108",
+    "subject": "Biology",
+    "assignment_title": "World War II Analysis - Biology",
+    "due_date": "2025-07-19",
+    "status": "Completed"
+  },
+  {
+    "id": 158,
+    "student_id": "STU108",
+    "subject": "Physics",
+    "assignment_title": "Geometry Theorems Proof - Physics",
+    "due_date": "2025-07-22",
+    "status": "Completed"
+  },
+  {
+    "id": 159,
+    "student_id": "STU108",
+    "subject": "Biology",
+    "assignment_title": "World War II Analysis - Biology",
+    "due_date": "2025-07-25",
+    "status": "Pending"
+  },
+  {
+    "id": 160,
+    "student_id": "STU108",
+    "subject": "Chemistry",
+    "assignment_title": "Biology Diagram Drawing - Chemistry",
+    "due_date": "2025-07-28",
+    "status": "Completed"
+  },
+  {
+    "id": 161,
+    "student_id": "STU109",
+    "subject": "Chemistry",
+    "assignment_title": "Essay on Shakespeare - Chemistry",
+    "due_date": "2025-06-01",
+    "status": "Completed"
+  },
+  {
+    "id": 162,
+    "student_id": "STU109",
+    "subject": "Chemistry",
+    "assignment_title": "Electromagnetism Quiz - Chemistry",
+    "due_date": "2025-06-04",
+    "status": "Completed"
+  },
+  {
+    "id": 163,
+    "student_id": "STU109",
+    "subject": "Physics",
+    "assignment_title": "Chemistry Equations - Physics",
+    "due_date": "2025-06-07",
+    "status": "Pending"
+  },
+  {
+    "id": 164,
+    "student_id": "STU109",
+    "subject": "Computer Science",
+    "assignment_title": "Electromagnetism Quiz - Computer Science",
+    "due_date": "2025-06-10",
+    "status": "Pending"
+  },
+  {
+    "id": 165,
+    "student_id": "STU109",
+    "subject": "History",
+    "assignment_title": "World War II Analysis - History",
+    "due_date": "2025-06-13",
+    "status": "Completed"
+  },
+  {
+    "id": 166,
+    "student_id": "STU109",
+    "subject": "Computer Science",
+    "assignment_title": "Physics Lab Report - Computer Science",
+    "due_date": "2025-06-16",
+    "status": "Pending"
+  },
+  {
+    "id": 167,
+    "student_id": "STU109",
+    "subject": "Computer Science",
+    "assignment_title": "Essay on Shakespeare - Computer Science",
+    "due_date": "2025-06-19",
+    "status": "Pending"
+  },
+  {
+    "id": 168,
+    "student_id": "STU109",
+    "subject": "Mathematics",
+    "assignment_title": "World War II Analysis - Mathematics",
+    "due_date": "2025-06-22",
+    "status": "Completed"
+  },
+  {
+    "id": 169,
+    "student_id": "STU109",
+    "subject": "English",
+    "assignment_title": "Python Programming Task - English",
+    "due_date": "2025-06-25",
+    "status": "Pending"
+  },
+  {
+    "id": 170,
+    "student_id": "STU109",
+    "subject": "Mathematics",
+    "assignment_title": "Algebra Problem Set - Mathematics",
+    "due_date": "2025-06-28",
+    "status": "Pending"
+  },
+  {
+    "id": 171,
+    "student_id": "STU109",
+    "subject": "English",
+    "assignment_title": "Physics Lab Report - English",
+    "due_date": "2025-07-01",
+    "status": "Completed"
+  },
+  {
+    "id": 172,
+    "student_id": "STU109",
+    "subject": "Geography",
+    "assignment_title": "Python Programming Task - Geography",
+    "due_date": "2025-07-04",
+    "status": "Completed"
+  },
+  {
+    "id": 173,
+    "student_id": "STU109",
+    "subject": "Computer Science",
+    "assignment_title": "Electromagnetism Quiz - Computer Science",
+    "due_date": "2025-07-07",
+    "status": "Completed"
+  },
+  {
+    "id": 174,
+    "student_id": "STU109",
+    "subject": "History",
+    "assignment_title": "Electromagnetism Quiz - History",
+    "due_date": "2025-07-10",
+    "status": "Pending"
+  },
+  {
+    "id": 175,
+    "student_id": "STU109",
+    "subject": "Chemistry",
+    "assignment_title": "Algebra Problem Set - Chemistry",
+    "due_date": "2025-07-13",
+    "status": "Pending"
+  },
+  {
+    "id": 176,
+    "student_id": "STU109",
+    "subject": "Physics",
+    "assignment_title": "World War II Analysis - Physics",
+    "due_date": "2025-07-16",
+    "status": "Completed"
+  },
+  {
+    "id": 177,
+    "student_id": "STU109",
+    "subject": "Chemistry",
+    "assignment_title": "Algebra Problem Set - Chemistry",
+    "due_date": "2025-07-19",
+    "status": "Completed"
+  },
+  {
+    "id": 178,
+    "student_id": "STU109",
+    "subject": "Computer Science",
+    "assignment_title": "Python Programming Task - Computer Science",
+    "due_date": "2025-07-22",
+    "status": "Completed"
+  },
+  {
+    "id": 179,
+    "student_id": "STU109",
+    "subject": "History",
+    "assignment_title": "World War II Analysis - History",
+    "due_date": "2025-07-25",
+    "status": "Pending"
+  },
+  {
+    "id": 180,
+    "student_id": "STU109",
+    "subject": "Geography",
+    "assignment_title": "Map Plotting Exercise - Geography",
+    "due_date": "2025-07-28",
+    "status": "Pending"
+  },
+  {
+    "id": 181,
+    "student_id": "STU110",
+    "subject": "Mathematics",
+    "assignment_title": "World War II Analysis - Mathematics",
+    "due_date": "2025-06-01",
+    "status": "Completed"
+  },
+  {
+    "id": 182,
+    "student_id": "STU110",
+    "subject": "History",
+    "assignment_title": "Physics Lab Report - History",
+    "due_date": "2025-06-04",
+    "status": "Pending"
+  },
+  {
+    "id": 183,
+    "student_id": "STU110",
+    "subject": "English",
+    "assignment_title": "Essay on Shakespeare - English",
+    "due_date": "2025-06-07",
+    "status": "Completed"
+  },
+  {
+    "id": 184,
+    "student_id": "STU110",
+    "subject": "History",
+    "assignment_title": "Physics Lab Report - History",
+    "due_date": "2025-06-10",
+    "status": "Completed"
+  },
+  {
+    "id": 185,
+    "student_id": "STU110",
+    "subject": "History",
+    "assignment_title": "Essay on Shakespeare - History",
+    "due_date": "2025-06-13",
+    "status": "Pending"
+  },
+  {
+    "id": 186,
+    "student_id": "STU110",
+    "subject": "Chemistry",
+    "assignment_title": "Electromagnetism Quiz - Chemistry",
+    "due_date": "2025-06-16",
+    "status": "Completed"
+  },
+  {
+    "id": 187,
+    "student_id": "STU110",
+    "subject": "English",
+    "assignment_title": "Geometry Theorems Proof - English",
+    "due_date": "2025-06-19",
+    "status": "Pending"
+  },
+  {
+    "id": 188,
+    "student_id": "STU110",
+    "subject": "History",
+    "assignment_title": "Chemistry Equations - History",
+    "due_date": "2025-06-22",
+    "status": "Completed"
+  },
+  {
+    "id": 189,
+    "student_id": "STU110",
+    "subject": "Geography",
+    "assignment_title": "Geometry Theorems Proof - Geography",
+    "due_date": "2025-06-25",
+    "status": "Pending"
+  },
+  {
+    "id": 190,
+    "student_id": "STU110",
+    "subject": "Mathematics",
+    "assignment_title": "World War II Analysis - Mathematics",
+    "due_date": "2025-06-28",
+    "status": "Pending"
+  },
+  {
+    "id": 191,
+    "student_id": "STU110",
+    "subject": "Chemistry",
+    "assignment_title": "Biology Diagram Drawing - Chemistry",
+    "due_date": "2025-07-01",
+    "status": "Pending"
+  },
+  {
+    "id": 192,
+    "student_id": "STU110",
+    "subject": "Computer Science",
+    "assignment_title": "Biology Diagram Drawing - Computer Science",
+    "due_date": "2025-07-04",
+    "status": "Completed"
+  },
+  {
+    "id": 193,
+    "student_id": "STU110",
+    "subject": "Chemistry",
+    "assignment_title": "Chemistry Equations - Chemistry",
+    "due_date": "2025-07-07",
+    "status": "Completed"
+  },
+  {
+    "id": 194,
+    "student_id": "STU110",
+    "subject": "English",
+    "assignment_title": "Physics Lab Report - English",
+    "due_date": "2025-07-10",
+    "status": "Completed"
+  },
+  {
+    "id": 195,
+    "student_id": "STU110",
+    "subject": "History",
+    "assignment_title": "Electromagnetism Quiz - History",
+    "due_date": "2025-07-13",
+    "status": "Completed"
+  },
+  {
+    "id": 196,
+    "student_id": "STU110",
+    "subject": "Geography",
+    "assignment_title": "Chemistry Equations - Geography",
+    "due_date": "2025-07-16",
+    "status": "Completed"
+  },
+  {
+    "id": 197,
+    "student_id": "STU110",
+    "subject": "Chemistry",
+    "assignment_title": "Electromagnetism Quiz - Chemistry",
+    "due_date": "2025-07-19",
+    "status": "Completed"
+  },
+  {
+    "id": 198,
+    "student_id": "STU110",
+    "subject": "Computer Science",
+    "assignment_title": "Algebra Problem Set - Computer Science",
+    "due_date": "2025-07-22",
+    "status": "Pending"
+  },
+  {
+    "id": 199,
+    "student_id": "STU110",
+    "subject": "History",
+    "assignment_title": "Biology Diagram Drawing - History",
+    "due_date": "2025-07-25",
+    "status": "Pending"
+  },
+  {
+    "id": 200,
+    "student_id": "STU110",
+    "subject": "English",
+    "assignment_title": "Python Programming Task - English",
+    "due_date": "2025-07-28",
+    "status": "Completed"
+  }
+]

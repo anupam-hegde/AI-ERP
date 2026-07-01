@@ -1,0 +1,866 @@
+[
+  {
+    "id": 61,
+    "grade": "10",
+    "day_of_week": "Friday",
+    "class_time": "08:00-09:00",
+    "subject": "English",
+    "room": "Room 101"
+  },
+  {
+    "id": 62,
+    "grade": "10",
+    "day_of_week": "Friday",
+    "class_time": "09:00-10:00",
+    "subject": "History",
+    "room": "Room 103"
+  },
+  {
+    "id": 63,
+    "grade": "10",
+    "day_of_week": "Friday",
+    "class_time": "10:30-11:30",
+    "subject": "Geography",
+    "room": "Lab A"
+  },
+  {
+    "id": 64,
+    "grade": "10",
+    "day_of_week": "Friday",
+    "class_time": "11:30-12:30",
+    "subject": "Computer Science",
+    "room": "Hall C"
+  },
+  {
+    "id": 65,
+    "grade": "10",
+    "day_of_week": "Friday",
+    "class_time": "13:00-14:00",
+    "subject": "Mathematics",
+    "room": "Room 102"
+  },
+  {
+    "id": 66,
+    "grade": "10",
+    "day_of_week": "Friday",
+    "class_time": "14:00-15:00",
+    "subject": "Physics",
+    "room": "Hall C"
+  },
+  {
+    "id": 37,
+    "grade": "10",
+    "day_of_week": "Monday",
+    "class_time": "08:00-09:00",
+    "subject": "Mathematics",
+    "room": "Lab A"
+  },
+  {
+    "id": 38,
+    "grade": "10",
+    "day_of_week": "Monday",
+    "class_time": "09:00-10:00",
+    "subject": "Physics",
+    "room": "Room 101"
+  },
+  {
+    "id": 39,
+    "grade": "10",
+    "day_of_week": "Monday",
+    "class_time": "10:30-11:30",
+    "subject": "Chemistry",
+    "room": "Room 102"
+  },
+  {
+    "id": 40,
+    "grade": "10",
+    "day_of_week": "Monday",
+    "class_time": "11:30-12:30",
+    "subject": "Biology",
+    "room": "Lab A"
+  },
+  {
+    "id": 41,
+    "grade": "10",
+    "day_of_week": "Monday",
+    "class_time": "13:00-14:00",
+    "subject": "English",
+    "room": "Room 103"
+  },
+  {
+    "id": 42,
+    "grade": "10",
+    "day_of_week": "Monday",
+    "class_time": "14:00-15:00",
+    "subject": "History",
+    "room": "Room 101"
+  },
+  {
+    "id": 67,
+    "grade": "10",
+    "day_of_week": "Saturday",
+    "class_time": "08:00-09:00",
+    "subject": "History",
+    "room": "Lab A"
+  },
+  {
+    "id": 68,
+    "grade": "10",
+    "day_of_week": "Saturday",
+    "class_time": "09:00-10:00",
+    "subject": "Geography",
+    "room": "Lab A"
+  },
+  {
+    "id": 69,
+    "grade": "10",
+    "day_of_week": "Saturday",
+    "class_time": "10:30-11:30",
+    "subject": "Computer Science",
+    "room": "Lab B"
+  },
+  {
+    "id": 70,
+    "grade": "10",
+    "day_of_week": "Saturday",
+    "class_time": "11:30-12:30",
+    "subject": "Mathematics",
+    "room": "Room 101"
+  },
+  {
+    "id": 71,
+    "grade": "10",
+    "day_of_week": "Saturday",
+    "class_time": "13:00-14:00",
+    "subject": "Physics",
+    "room": "Room 101"
+  },
+  {
+    "id": 72,
+    "grade": "10",
+    "day_of_week": "Saturday",
+    "class_time": "14:00-15:00",
+    "subject": "Chemistry",
+    "room": "Room 101"
+  },
+  {
+    "id": 55,
+    "grade": "10",
+    "day_of_week": "Thursday",
+    "class_time": "08:00-09:00",
+    "subject": "Biology",
+    "room": "Room 101"
+  },
+  {
+    "id": 56,
+    "grade": "10",
+    "day_of_week": "Thursday",
+    "class_time": "09:00-10:00",
+    "subject": "English",
+    "room": "Hall C"
+  },
+  {
+    "id": 57,
+    "grade": "10",
+    "day_of_week": "Thursday",
+    "class_time": "10:30-11:30",
+    "subject": "History",
+    "room": "Hall C"
+  },
+  {
+    "id": 58,
+    "grade": "10",
+    "day_of_week": "Thursday",
+    "class_time": "11:30-12:30",
+    "subject": "Geography",
+    "room": "Room 103"
+  },
+  {
+    "id": 59,
+    "grade": "10",
+    "day_of_week": "Thursday",
+    "class_time": "13:00-14:00",
+    "subject": "Computer Science",
+    "room": "Room 102"
+  },
+  {
+    "id": 60,
+    "grade": "10",
+    "day_of_week": "Thursday",
+    "class_time": "14:00-15:00",
+    "subject": "Mathematics",
+    "room": "Room 102"
+  },
+  {
+    "id": 43,
+    "grade": "10",
+    "day_of_week": "Tuesday",
+    "class_time": "08:00-09:00",
+    "subject": "Physics",
+    "room": "Lab A"
+  },
+  {
+    "id": 44,
+    "grade": "10",
+    "day_of_week": "Tuesday",
+    "class_time": "09:00-10:00",
+    "subject": "Chemistry",
+    "room": "Room 101"
+  },
+  {
+    "id": 45,
+    "grade": "10",
+    "day_of_week": "Tuesday",
+    "class_time": "10:30-11:30",
+    "subject": "Biology",
+    "room": "Lab A"
+  },
+  {
+    "id": 46,
+    "grade": "10",
+    "day_of_week": "Tuesday",
+    "class_time": "11:30-12:30",
+    "subject": "English",
+    "room": "Lab B"
+  },
+  {
+    "id": 47,
+    "grade": "10",
+    "day_of_week": "Tuesday",
+    "class_time": "13:00-14:00",
+    "subject": "History",
+    "room": "Room 103"
+  },
+  {
+    "id": 48,
+    "grade": "10",
+    "day_of_week": "Tuesday",
+    "class_time": "14:00-15:00",
+    "subject": "Geography",
+    "room": "Room 102"
+  },
+  {
+    "id": 49,
+    "grade": "10",
+    "day_of_week": "Wednesday",
+    "class_time": "08:00-09:00",
+    "subject": "Chemistry",
+    "room": "Lab A"
+  },
+  {
+    "id": 50,
+    "grade": "10",
+    "day_of_week": "Wednesday",
+    "class_time": "09:00-10:00",
+    "subject": "Biology",
+    "room": "Room 101"
+  },
+  {
+    "id": 51,
+    "grade": "10",
+    "day_of_week": "Wednesday",
+    "class_time": "10:30-11:30",
+    "subject": "English",
+    "room": "Room 103"
+  },
+  {
+    "id": 52,
+    "grade": "10",
+    "day_of_week": "Wednesday",
+    "class_time": "11:30-12:30",
+    "subject": "History",
+    "room": "Room 102"
+  },
+  {
+    "id": 53,
+    "grade": "10",
+    "day_of_week": "Wednesday",
+    "class_time": "13:00-14:00",
+    "subject": "Geography",
+    "room": "Room 101"
+  },
+  {
+    "id": 54,
+    "grade": "10",
+    "day_of_week": "Wednesday",
+    "class_time": "14:00-15:00",
+    "subject": "Computer Science",
+    "room": "Room 103"
+  },
+  {
+    "id": 97,
+    "grade": "11",
+    "day_of_week": "Friday",
+    "class_time": "08:00-09:00",
+    "subject": "English",
+    "room": "Room 101"
+  },
+  {
+    "id": 98,
+    "grade": "11",
+    "day_of_week": "Friday",
+    "class_time": "09:00-10:00",
+    "subject": "History",
+    "room": "Hall C"
+  },
+  {
+    "id": 99,
+    "grade": "11",
+    "day_of_week": "Friday",
+    "class_time": "10:30-11:30",
+    "subject": "Geography",
+    "room": "Lab B"
+  },
+  {
+    "id": 100,
+    "grade": "11",
+    "day_of_week": "Friday",
+    "class_time": "11:30-12:30",
+    "subject": "Computer Science",
+    "room": "Lab B"
+  },
+  {
+    "id": 101,
+    "grade": "11",
+    "day_of_week": "Friday",
+    "class_time": "13:00-14:00",
+    "subject": "Mathematics",
+    "room": "Room 102"
+  },
+  {
+    "id": 102,
+    "grade": "11",
+    "day_of_week": "Friday",
+    "class_time": "14:00-15:00",
+    "subject": "Physics",
+    "room": "Hall C"
+  },
+  {
+    "id": 73,
+    "grade": "11",
+    "day_of_week": "Monday",
+    "class_time": "08:00-09:00",
+    "subject": "Mathematics",
+    "room": "Room 103"
+  },
+  {
+    "id": 74,
+    "grade": "11",
+    "day_of_week": "Monday",
+    "class_time": "09:00-10:00",
+    "subject": "Physics",
+    "room": "Room 102"
+  },
+  {
+    "id": 75,
+    "grade": "11",
+    "day_of_week": "Monday",
+    "class_time": "10:30-11:30",
+    "subject": "Chemistry",
+    "room": "Room 102"
+  },
+  {
+    "id": 76,
+    "grade": "11",
+    "day_of_week": "Monday",
+    "class_time": "11:30-12:30",
+    "subject": "Biology",
+    "room": "Lab B"
+  },
+  {
+    "id": 77,
+    "grade": "11",
+    "day_of_week": "Monday",
+    "class_time": "13:00-14:00",
+    "subject": "English",
+    "room": "Hall C"
+  },
+  {
+    "id": 78,
+    "grade": "11",
+    "day_of_week": "Monday",
+    "class_time": "14:00-15:00",
+    "subject": "History",
+    "room": "Lab B"
+  },
+  {
+    "id": 103,
+    "grade": "11",
+    "day_of_week": "Saturday",
+    "class_time": "08:00-09:00",
+    "subject": "History",
+    "room": "Room 102"
+  },
+  {
+    "id": 104,
+    "grade": "11",
+    "day_of_week": "Saturday",
+    "class_time": "09:00-10:00",
+    "subject": "Geography",
+    "room": "Room 103"
+  },
+  {
+    "id": 105,
+    "grade": "11",
+    "day_of_week": "Saturday",
+    "class_time": "10:30-11:30",
+    "subject": "Computer Science",
+    "room": "Lab A"
+  },
+  {
+    "id": 106,
+    "grade": "11",
+    "day_of_week": "Saturday",
+    "class_time": "11:30-12:30",
+    "subject": "Mathematics",
+    "room": "Room 101"
+  },
+  {
+    "id": 107,
+    "grade": "11",
+    "day_of_week": "Saturday",
+    "class_time": "13:00-14:00",
+    "subject": "Physics",
+    "room": "Lab B"
+  },
+  {
+    "id": 108,
+    "grade": "11",
+    "day_of_week": "Saturday",
+    "class_time": "14:00-15:00",
+    "subject": "Chemistry",
+    "room": "Room 103"
+  },
+  {
+    "id": 91,
+    "grade": "11",
+    "day_of_week": "Thursday",
+    "class_time": "08:00-09:00",
+    "subject": "Biology",
+    "room": "Lab A"
+  },
+  {
+    "id": 92,
+    "grade": "11",
+    "day_of_week": "Thursday",
+    "class_time": "09:00-10:00",
+    "subject": "English",
+    "room": "Room 101"
+  },
+  {
+    "id": 93,
+    "grade": "11",
+    "day_of_week": "Thursday",
+    "class_time": "10:30-11:30",
+    "subject": "History",
+    "room": "Room 101"
+  },
+  {
+    "id": 94,
+    "grade": "11",
+    "day_of_week": "Thursday",
+    "class_time": "11:30-12:30",
+    "subject": "Geography",
+    "room": "Lab A"
+  },
+  {
+    "id": 95,
+    "grade": "11",
+    "day_of_week": "Thursday",
+    "class_time": "13:00-14:00",
+    "subject": "Computer Science",
+    "room": "Lab B"
+  },
+  {
+    "id": 96,
+    "grade": "11",
+    "day_of_week": "Thursday",
+    "class_time": "14:00-15:00",
+    "subject": "Mathematics",
+    "room": "Lab B"
+  },
+  {
+    "id": 79,
+    "grade": "11",
+    "day_of_week": "Tuesday",
+    "class_time": "08:00-09:00",
+    "subject": "Physics",
+    "room": "Lab B"
+  },
+  {
+    "id": 80,
+    "grade": "11",
+    "day_of_week": "Tuesday",
+    "class_time": "09:00-10:00",
+    "subject": "Chemistry",
+    "room": "Lab A"
+  },
+  {
+    "id": 81,
+    "grade": "11",
+    "day_of_week": "Tuesday",
+    "class_time": "10:30-11:30",
+    "subject": "Biology",
+    "room": "Room 101"
+  },
+  {
+    "id": 82,
+    "grade": "11",
+    "day_of_week": "Tuesday",
+    "class_time": "11:30-12:30",
+    "subject": "English",
+    "room": "Room 103"
+  },
+  {
+    "id": 83,
+    "grade": "11",
+    "day_of_week": "Tuesday",
+    "class_time": "13:00-14:00",
+    "subject": "History",
+    "room": "Room 102"
+  },
+  {
+    "id": 84,
+    "grade": "11",
+    "day_of_week": "Tuesday",
+    "class_time": "14:00-15:00",
+    "subject": "Geography",
+    "room": "Room 103"
+  },
+  {
+    "id": 85,
+    "grade": "11",
+    "day_of_week": "Wednesday",
+    "class_time": "08:00-09:00",
+    "subject": "Chemistry",
+    "room": "Room 101"
+  },
+  {
+    "id": 86,
+    "grade": "11",
+    "day_of_week": "Wednesday",
+    "class_time": "09:00-10:00",
+    "subject": "Biology",
+    "room": "Room 101"
+  },
+  {
+    "id": 87,
+    "grade": "11",
+    "day_of_week": "Wednesday",
+    "class_time": "10:30-11:30",
+    "subject": "English",
+    "room": "Room 102"
+  },
+  {
+    "id": 88,
+    "grade": "11",
+    "day_of_week": "Wednesday",
+    "class_time": "11:30-12:30",
+    "subject": "History",
+    "room": "Lab A"
+  },
+  {
+    "id": 89,
+    "grade": "11",
+    "day_of_week": "Wednesday",
+    "class_time": "13:00-14:00",
+    "subject": "Geography",
+    "room": "Hall C"
+  },
+  {
+    "id": 90,
+    "grade": "11",
+    "day_of_week": "Wednesday",
+    "class_time": "14:00-15:00",
+    "subject": "Computer Science",
+    "room": "Lab B"
+  },
+  {
+    "id": 25,
+    "grade": "9",
+    "day_of_week": "Friday",
+    "class_time": "08:00-09:00",
+    "subject": "English",
+    "room": "Lab B"
+  },
+  {
+    "id": 26,
+    "grade": "9",
+    "day_of_week": "Friday",
+    "class_time": "09:00-10:00",
+    "subject": "History",
+    "room": "Room 101"
+  },
+  {
+    "id": 27,
+    "grade": "9",
+    "day_of_week": "Friday",
+    "class_time": "10:30-11:30",
+    "subject": "Geography",
+    "room": "Hall C"
+  },
+  {
+    "id": 28,
+    "grade": "9",
+    "day_of_week": "Friday",
+    "class_time": "11:30-12:30",
+    "subject": "Computer Science",
+    "room": "Lab B"
+  },
+  {
+    "id": 29,
+    "grade": "9",
+    "day_of_week": "Friday",
+    "class_time": "13:00-14:00",
+    "subject": "Mathematics",
+    "room": "Room 101"
+  },
+  {
+    "id": 30,
+    "grade": "9",
+    "day_of_week": "Friday",
+    "class_time": "14:00-15:00",
+    "subject": "Physics",
+    "room": "Room 103"
+  },
+  {
+    "id": 1,
+    "grade": "9",
+    "day_of_week": "Monday",
+    "class_time": "08:00-09:00",
+    "subject": "Mathematics",
+    "room": "Lab B"
+  },
+  {
+    "id": 2,
+    "grade": "9",
+    "day_of_week": "Monday",
+    "class_time": "09:00-10:00",
+    "subject": "Physics",
+    "room": "Room 102"
+  },
+  {
+    "id": 3,
+    "grade": "9",
+    "day_of_week": "Monday",
+    "class_time": "10:30-11:30",
+    "subject": "Chemistry",
+    "room": "Room 103"
+  },
+  {
+    "id": 4,
+    "grade": "9",
+    "day_of_week": "Monday",
+    "class_time": "11:30-12:30",
+    "subject": "Biology",
+    "room": "Lab A"
+  },
+  {
+    "id": 5,
+    "grade": "9",
+    "day_of_week": "Monday",
+    "class_time": "13:00-14:00",
+    "subject": "English",
+    "room": "Room 102"
+  },
+  {
+    "id": 6,
+    "grade": "9",
+    "day_of_week": "Monday",
+    "class_time": "14:00-15:00",
+    "subject": "History",
+    "room": "Room 103"
+  },
+  {
+    "id": 31,
+    "grade": "9",
+    "day_of_week": "Saturday",
+    "class_time": "08:00-09:00",
+    "subject": "History",
+    "room": "Room 101"
+  },
+  {
+    "id": 32,
+    "grade": "9",
+    "day_of_week": "Saturday",
+    "class_time": "09:00-10:00",
+    "subject": "Geography",
+    "room": "Room 102"
+  },
+  {
+    "id": 33,
+    "grade": "9",
+    "day_of_week": "Saturday",
+    "class_time": "10:30-11:30",
+    "subject": "Computer Science",
+    "room": "Room 103"
+  },
+  {
+    "id": 34,
+    "grade": "9",
+    "day_of_week": "Saturday",
+    "class_time": "11:30-12:30",
+    "subject": "Mathematics",
+    "room": "Lab A"
+  },
+  {
+    "id": 35,
+    "grade": "9",
+    "day_of_week": "Saturday",
+    "class_time": "13:00-14:00",
+    "subject": "Physics",
+    "room": "Lab B"
+  },
+  {
+    "id": 36,
+    "grade": "9",
+    "day_of_week": "Saturday",
+    "class_time": "14:00-15:00",
+    "subject": "Chemistry",
+    "room": "Room 102"
+  },
+  {
+    "id": 19,
+    "grade": "9",
+    "day_of_week": "Thursday",
+    "class_time": "08:00-09:00",
+    "subject": "Biology",
+    "room": "Room 102"
+  },
+  {
+    "id": 20,
+    "grade": "9",
+    "day_of_week": "Thursday",
+    "class_time": "09:00-10:00",
+    "subject": "English",
+    "room": "Room 103"
+  },
+  {
+    "id": 21,
+    "grade": "9",
+    "day_of_week": "Thursday",
+    "class_time": "10:30-11:30",
+    "subject": "History",
+    "room": "Room 101"
+  },
+  {
+    "id": 22,
+    "grade": "9",
+    "day_of_week": "Thursday",
+    "class_time": "11:30-12:30",
+    "subject": "Geography",
+    "room": "Hall C"
+  },
+  {
+    "id": 23,
+    "grade": "9",
+    "day_of_week": "Thursday",
+    "class_time": "13:00-14:00",
+    "subject": "Computer Science",
+    "room": "Lab A"
+  },
+  {
+    "id": 24,
+    "grade": "9",
+    "day_of_week": "Thursday",
+    "class_time": "14:00-15:00",
+    "subject": "Mathematics",
+    "room": "Room 103"
+  },
+  {
+    "id": 7,
+    "grade": "9",
+    "day_of_week": "Tuesday",
+    "class_time": "08:00-09:00",
+    "subject": "Physics",
+    "room": "Hall C"
+  },
+  {
+    "id": 8,
+    "grade": "9",
+    "day_of_week": "Tuesday",
+    "class_time": "09:00-10:00",
+    "subject": "Chemistry",
+    "room": "Lab B"
+  },
+  {
+    "id": 9,
+    "grade": "9",
+    "day_of_week": "Tuesday",
+    "class_time": "10:30-11:30",
+    "subject": "Biology",
+    "room": "Lab A"
+  },
+  {
+    "id": 10,
+    "grade": "9",
+    "day_of_week": "Tuesday",
+    "class_time": "11:30-12:30",
+    "subject": "English",
+    "room": "Lab A"
+  },
+  {
+    "id": 11,
+    "grade": "9",
+    "day_of_week": "Tuesday",
+    "class_time": "13:00-14:00",
+    "subject": "History",
+    "room": "Room 103"
+  },
+  {
+    "id": 12,
+    "grade": "9",
+    "day_of_week": "Tuesday",
+    "class_time": "14:00-15:00",
+    "subject": "Geography",
+    "room": "Lab A"
+  },
+  {
+    "id": 13,
+    "grade": "9",
+    "day_of_week": "Wednesday",
+    "class_time": "08:00-09:00",
+    "subject": "Chemistry",
+    "room": "Lab B"
+  },
+  {
+    "id": 14,
+    "grade": "9",
+    "day_of_week": "Wednesday",
+    "class_time": "09:00-10:00",
+    "subject": "Biology",
+    "room": "Lab B"
+  },
+  {
+    "id": 15,
+    "grade": "9",
+    "day_of_week": "Wednesday",
+    "class_time": "10:30-11:30",
+    "subject": "English",
+    "room": "Lab A"
+  },
+  {
+    "id": 16,
+    "grade": "9",
+    "day_of_week": "Wednesday",
+    "class_time": "11:30-12:30",
+    "subject": "History",
+    "room": "Room 102"
+  },
+  {
+    "id": 17,
+    "grade": "9",
+    "day_of_week": "Wednesday",
+    "class_time": "13:00-14:00",
+    "subject": "Geography",
+    "room": "Room 102"
+  },
+  {
+    "id": 18,
+    "grade": "9",
+    "day_of_week": "Wednesday",
+    "class_time": "14:00-15:00",
+    "subject": "Computer Science",
+    "room": "Lab B"
+  }
+]
